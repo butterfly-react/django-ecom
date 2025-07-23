@@ -19,11 +19,6 @@ class Product(models.Model):
     collection = models.ForeignKey(Collection, on_delete=models.PROTECT)
     promotion = models.ManyToManyField(Promotion)
     
-    class Meta:
-        verbose_name_plural = 'Products'
-        ordering = ['last_update']
-        
-    
 
 class Customer(models.Model):
     
